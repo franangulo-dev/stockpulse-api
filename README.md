@@ -80,7 +80,7 @@ The relational model (`stockpulse_db`) runs on MySQL 8 (InnoDB) and enforces dat
 
 1. **Clone the repository and install dependencies:**
 ```bash 
-git clone <https://github.com/franangulo-dev/stockpulse-api.git>
+git clone https://github.com/franangulo-dev/stockpulse-api.git
 cd stockpulse-api
 npm install
 ```
