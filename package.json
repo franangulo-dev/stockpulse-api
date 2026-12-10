@@ -6,11 +6,12 @@
   "type": "module",
   "directories": {
     "test": "tests"
+
   },
   "scripts": {
     "start": "node --env-file=.env src/server.js",
     "dev": "node --env-file=.env --watch src/server.js",
-    "test": "NODE_OPTIONS=--experimental-vm-modules npx jest",
+"test": "node --env-file=.env --experimental-vm-modules node_modules/jest/bin/jest.js",
     "lint": "standard"
   },
   "keywords": [],
@@ -28,5 +29,9 @@
   "devDependencies": {
     "jest": "30.5.2",
     "standard": "17.1.2"
-  }
+  }, "standard": {
+  "env": [
+    "jest"
+  ]
+}
 }
