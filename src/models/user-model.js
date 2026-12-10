@@ -25,7 +25,7 @@ export class UserModel {
 
   static async findById (id) {
     const [users] = await pool.query(
-      'SELECT BIN_TO_UUID(id) AS id, username, role FROM users where id= UUID_TO_BIN(?);',
+      'SELECT BIN_TO_UUID(id) AS id, username, role FROM users where id = UUID_TO_BIN(?);',
       [id]
     )
     return users[0] || null
